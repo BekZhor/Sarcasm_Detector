@@ -69,10 +69,17 @@ MODELS = {
         "max_length": 128,
     },
     "xlm_roberta_mixed": {
-        "title": "XLM-RoBERTa · Mixed (EN / RU / KZ)",
+        "title": "XLM-RoBERTa · Mixed (EN / RU / KK)",
         "description": "News + Reddit · English, Russian, Kazakh",
         "kind": "hf",
         "dir": "xlm_roberta_mixed",
+        "max_length": 128,
+    },
+    "xlm_roberta_tuned": {
+        "title": "XLM-RoBERTa · Tuned (EN / RU / KK)",
+        "description": "Hyperparameter-tuned · higher precision, weaker on Kazakh",
+        "kind": "hf",
+        "dir": "best_checkpoint",
         "max_length": 128,
     },
 }
